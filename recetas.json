@@ -1,0 +1,115 @@
+{
+    "Ceviche de Conchas Negras": {
+        "Info": {
+            "duracion": "30min",
+            "porciones": "4 porciones",
+            "dificultad": "Media",
+            "categoria": "Plato Principal",
+            "calorias": "300 por porción",
+            "descripcion": "Versión costeña del ceviche con conchas negras, muy fresco y picante."
+        },
+        "Ingredientes": [
+            "500 g de conchas negras limpias",
+            "10 limones verdes",
+            "1 cebolla roja en pluma",
+            "2 ajíes limo picados",
+            "1 manojo de culantro picado",
+            "Sal al gusto",
+            "Pimienta al gusto"
+        ],
+        "Procedimiento": [
+            "Lavar las conchas y colocarlas en un bol.",
+            "Agregar sal, pimienta y ají limo.",
+            "Exprimir los limones y verter sobre las conchas.",
+            "Añadir cebolla en pluma y culantro.",
+            "Mezclar suavemente y dejar reposar 10 minutos antes de servir."
+        ],
+        "Imagen": "https://micevichedehoy.com/assets/images/ceviche-de-conchas-negras_800x534.webp",
+        "color": "#D4F1F4"
+    },
+    "Seco de Cabrito": {
+        "Info": {
+            "duracion": "2h",
+            "porciones": "6 porciones",
+            "dificultad": "Media",
+            "categoria": "Plato Principal",
+            "calorias": "550 por porción",
+            "descripcion": "Estofado de cabrito con cerveza y cilantro, típico de la sierra peruana."
+        },
+        "Ingredientes": [
+            "1.5 kg de cabrito en trozos",
+            "1 cebolla roja picada",
+            "4 dientes de ajo picados",
+            "1 taza de cerveza negra",
+            "1 manojo de culantro",
+            "1 ají amarillo molido",
+            "Sal y pimienta al gusto",
+            "Aceite vegetal"
+        ],
+        "Procedimiento": [
+            "Sellar el cabrito en aceite caliente hasta dorar.",
+            "Sofreír cebolla y ajo, agregar ají amarillo y mezclar.",
+            "Incorporar el cabrito y la cerveza, cocinar a fuego lento 1 hora.",
+            "Agregar culantro picado, rectificar sal y pimienta.",
+            "Cocinar 30 minutos más hasta que la carne esté tierna."
+        ],
+        "Imagen": "https://buenazo.cronosmedia.glr.pe/original/2020/09/22/5f6956de0352f279c449e24e.jpg",
+        "color": "#FDE2D0"
+    },
+    "Causa de Atún": {
+        "Info": {
+            "duracion": "35min",
+            "porciones": "6 porciones",
+            "dificultad": "Fácil",
+            "categoria": "Entrada",
+            "calorias": "320 por porción",
+            "descripcion": "Versión de causa limeña con relleno de atún y verduras."
+        },
+        "Ingredientes": [
+            "1 kg de papa amarilla",
+            "2 latas de atún en agua",
+            "3 limones verdes",
+            "1/2 taza de mayonesa",
+            "1 cebolla roja picada",
+            "1 palta",
+            "Sal y pimienta al gusto",
+            "Aceitunas negras para decorar"
+        ],
+        "Procedimiento": [
+            "Hervir las papas y hacer puré.",
+            "Mezclar el puré con jugo de limón, sal y pimienta.",
+            "Preparar el relleno mezclando atún, mayonesa y cebolla.",
+            "En un molde, colocar una capa de papa, luego el relleno y otra capa de papa.",
+            "Decorar con palta y aceitunas antes de servir frío."
+        ],
+        "Imagen": "https://www.paulinacocina.net/wp-content/uploads/2014/01/causa-de-atun-peruana-1738317791.jpg",
+        "color": "#FFFACD"
+    },
+    "Pollo a la Brasa": {
+        "Info": {
+            "duracion": "1h 30min",
+            "porciones": "4 porciones",
+            "dificultad": "Media",
+            "categoria": "Plato Principal",
+            "calorias": "500 por porción",
+            "descripcion": "Pollo sazonado y asado al carbón, acompañado de papas fritas y salsa criolla."
+        },
+        "Ingredientes": [
+            "1 pollo entero limpio",
+            "3 cucharadas de ají panca molido",
+            "3 dientes de ajo picados",
+            "2 cucharadas de vinagre",
+            "1 cucharadita de comino",
+            "Sal y pimienta al gusto",
+            "Papas fritas y ensalada para acompañar"
+        ],
+        "Procedimiento": [
+            "Preparar una marinada con ají panca, ajo, vinagre, comino, sal y pimienta.",
+            "Frotar el pollo con la marinada y dejar reposar 1 hora.",
+            "Asar el pollo en horno o parrilla a fuego medio-alto durante 1 hora, dándole vuelta ocasionalmente.",
+            "Servir caliente con papas fritas y salsa criolla."
+        ],
+        "Imagen": "https://www.eatperu.com/wp-content/uploads/2019/10/pollo-a-la-brasa-with-salad-and-dipping-sauces.jpg",
+        "color": "#FFE4B5"
+    }
+}
